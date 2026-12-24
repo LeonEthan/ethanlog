@@ -794,11 +794,33 @@ mjx-container[display="true"] {
     }
 
     .post-content {
-        font-size: 17px;
+        font-size: 15.5px;
+        text-wrap: normal;
     }
 
     html[lang="zh"] .post-content {
-        font-size: 16px;
+        font-size: 15.5px;
+    }
+
+    .post-content p,
+    .post-content li {
+        text-align: justify;
+        text-justify: inter-word;
+        -webkit-hyphens: auto;
+        hyphens: auto;
+        hyphenate-limit-chars: 6 3 2;
+        text-wrap: normal;
+    }
+
+    html[lang="zh"] .post-content p,
+    html[lang="zh"] .post-content li {
+        text-justify: inter-ideograph;
+    }
+
+    .post-content :not(pre) > code,
+    .md-content :not(pre) > code {
+        -webkit-hyphens: none;
+        hyphens: none;
     }
 
     .md-content h2 {
