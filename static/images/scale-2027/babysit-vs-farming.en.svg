@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Newsreader", Georgia, serif; font-size: 34px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; fill: #73726C; letter-spacing: 0.05em; }
+      .card-title { font-family: "DM Sans", -apple-system, sans-serif; font-size: 20px; font-weight: 600; fill: #141413; }
+      .label { font-family: "DM Sans", -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; fill: #141413; }
+      .small { font-family: "DM Sans", -apple-system, sans-serif; font-size: 12.5px; fill: #5E5D59; }
+      .badge-text { font-family: "DM Sans", -apple-system, sans-serif; font-size: 11.5px; font-weight: 600; }
+      .footer-text { font-family: "DM Sans", -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#2E5E5A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <text x="600" y="56" text-anchor="middle" class="title">From Babysitting to Planting and Harvesting</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle">PARALLEL MICRO-MANAGEMENT  VS.  ASYNC AUTONOMOUS EXECUTION</text>
+
+  <!-- Left Panel: Babysit -->
+  <rect x="44" y="112" width="534" height="432" rx="16" fill="#F5EADB" stroke="#C5985A" stroke-width="2"/>
+  <text x="311" y="150" text-anchor="middle" class="card-title">Babysit · Parallel Micro-Management</text>
+  <text x="311" y="174" text-anchor="middle" class="small">How many agents you run depends on how many windows you can watch</text>
+
+  <rect x="74" y="206" width="144" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="90" cy="222" r="4" fill="#C96442"/>
+  <text x="102" y="227" class="label">Agent 1</text>
+  <text x="90" y="248" class="small">Off track, need fix</text>
+
+  <rect x="404" y="206" width="144" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="420" cy="222" r="4" fill="#C96442"/>
+  <text x="432" y="227" class="label">Agent 2</text>
+  <text x="420" y="248" class="small">Waiting for input</text>
+
+  <rect x="64" y="302" width="144" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="80" cy="318" r="4" fill="#C96442"/>
+  <text x="92" y="323" class="label">Agent 3</text>
+  <text x="80" y="344" class="small">Stuck on an error</text>
+
+  <rect x="414" y="302" width="144" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="430" cy="318" r="4" fill="#C96442"/>
+  <text x="442" y="323" class="label">Agent 4</text>
+  <text x="430" y="344" class="small">Review my diff</text>
+
+  <rect x="239" y="408" width="144" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="255" cy="424" r="4" fill="#C96442"/>
+  <text x="267" y="429" class="label">Agent 5</text>
+  <text x="255" y="450" class="small">Waiting for a task</text>
+
+  <circle cx="311" cy="322" r="52" fill="#FAF9F5" stroke="#C96442" stroke-width="2.5"/>
+  <circle cx="311" cy="305" r="12" fill="none" stroke="#141413" stroke-width="2.2"/>
+  <path d="M 290 338 C 292 324, 330 324, 332 338" fill="none" stroke="#141413" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="311" y="359" text-anchor="middle" class="badge-text" fill="#C96442">Bottleneck</text>
+
+  <line x1="218" y1="252" x2="266" y2="290" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="404" y1="252" x2="356" y2="290" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="210" y1="328" x2="256" y2="325" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="412" y1="328" x2="366" y2="325" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="311" y1="406" x2="311" y2="378" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+
+  <rect x="84" y="486" width="454" height="38" rx="8" fill="#FAF9F5" opacity="0.85"/>
+  <text x="311" y="510" text-anchor="middle" class="small" fill="#9E4A2D">At the end of the day, you can't tell who is working for whom</text>
+
+  <!-- Right Panel: Planting & Harvesting -->
+  <rect x="622" y="112" width="534" height="432" rx="16" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="889" y="150" text-anchor="middle" class="card-title">Planting &amp; Harvesting · Async Parallel</text>
+  <text x="889" y="174" text-anchor="middle" class="small">Make one agent reliable first, then dispatch high-level goals in parallel</text>
+
+  <rect x="729" y="200" width="320" height="48" rx="10" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="2"/>
+  <text x="889" y="229" text-anchor="middle" class="label">Morning: Plant High-Level Goals</text>
+
+  <path d="M 889 248 L 889 268 M 704 268 L 1074 268" stroke="#2E5E5A" stroke-width="1.8" fill="none"/>
+  <line x1="704" y1="268" x2="704" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="827" y1="268" x2="827" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="951" y1="268" x2="951" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="1074" y1="268" x2="1074" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+
+  <rect x="650" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="704" y="330" text-anchor="middle" class="label">Research</text>
+  <text x="704" y="350" text-anchor="middle" class="small">Market &amp; Comps</text>
+  <rect x="664" y="364" width="80" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="704" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">Autonomous</text>
+
+  <rect x="773" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="827" y="330" text-anchor="middle" class="label">Prototype</text>
+  <text x="827" y="350" text-anchor="middle" class="small">Code &amp; Review</text>
+  <rect x="787" y="364" width="80" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="827" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">Cross-check</text>
+
+  <rect x="897" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="951" y="330" text-anchor="middle" class="label">Design</text>
+  <text x="951" y="350" text-anchor="middle" class="small">UI &amp; Visuals</text>
+  <rect x="911" y="364" width="80" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="951" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">Iterate</text>
+
+  <rect x="1020" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="1074" y="330" text-anchor="middle" class="label">Auto QA</text>
+  <text x="1074" y="350" text-anchor="middle" class="small">Browser Tests</text>
+  <rect x="1034" y="364" width="80" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="1074" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">Verified</text>
+
+  <path d="M 704 392 L 704 412 L 1074 412 L 1074 392 M 827 392 L 827 412 M 951 392 L 951 412" stroke="#2E5E5A" stroke-width="1.8" fill="none"/>
+  <line x1="889" y1="412" x2="889" y2="434" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+
+  <rect x="709" y="438" width="360" height="44" rx="10" fill="#2E5E5A"/>
+  <text x="889" y="465" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="14.5" font-weight="600" fill="#FAF9F5">Later: Harvest Ready Outputs, Tend the Rest</text>
+
+  <text x="889" y="512" text-anchor="middle" class="small" fill="#244B48">pstack / tstack / gstack · One person directing a small team's execution</text>
+
+  <rect x="44" y="566" width="1112" height="46" rx="23" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="594" text-anchor="middle" class="footer-text">Stop splitting your 24 hours across four jobs — define goals, run work in parallel, and harvest asynchronously</text>
+</svg>

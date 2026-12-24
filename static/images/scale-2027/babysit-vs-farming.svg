@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Noto Serif SC", "Songti SC", Georgia, serif; font-size: 32px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 15px; fill: #73726C; letter-spacing: 0.04em; }
+      .card-title { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 21px; font-weight: 600; fill: #141413; }
+      .label { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 15px; font-weight: 500; fill: #141413; }
+      .small { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 13px; fill: #5E5D59; }
+      .badge-text { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 12px; font-weight: 600; }
+      .footer-text { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 15px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#2E5E5A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <!-- Header -->
+  <text x="600" y="58" text-anchor="middle" class="title">从「Babysit」到并发「种菜收菜」</text>
+  <text x="600" y="84" text-anchor="middle" class="subtitle">BABYSIT PARALLEL MICRO-MANAGEMENT  VS.  ASYNC AUTONOMOUS FARMING</text>
+
+  <!-- Left Panel: Babysit -->
+  <rect x="44" y="112" width="534" height="432" rx="16" fill="#F5EADB" stroke="#C5985A" stroke-width="2"/>
+  <text x="311" y="152" text-anchor="middle" class="card-title">Babysit · 并行微操</text>
+  <text x="311" y="176" text-anchor="middle" class="small">人盯屏幕，同时能跑几个取决于眼睛盯得住几个窗口</text>
+
+  <!-- 5 Chat Windows around human -->
+  <!-- Top Left -->
+  <rect x="74" y="206" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="92" cy="222" r="4" fill="#C96442"/>
+  <text x="104" y="227" class="label">Agent 1</text>
+  <text x="92" y="248" class="small">「跑偏了，求纠偏」</text>
+
+  <!-- Top Right -->
+  <rect x="412" y="206" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="430" cy="222" r="4" fill="#C96442"/>
+  <text x="442" y="227" class="label">Agent 2</text>
+  <text x="430" y="248" class="small">「等确认下一步」</text>
+
+  <!-- Mid Left -->
+  <rect x="64" y="302" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="82" cy="318" r="4" fill="#C96442"/>
+  <text x="94" y="323" class="label">Agent 3</text>
+  <text x="82" y="344" class="small">「报错卡住等你」</text>
+
+  <!-- Mid Right -->
+  <rect x="422" y="302" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="440" cy="318" r="4" fill="#C96442"/>
+  <text x="452" y="323" class="label">Agent 4</text>
+  <text x="440" y="344" class="small">「改完了快来看」</text>
+
+  <!-- Bottom Center -->
+  <rect x="243" y="408" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <circle cx="261" cy="424" r="4" fill="#C96442"/>
+  <text x="273" y="429" class="label">Agent 5</text>
+  <text x="261" y="450" class="small">「排队等你派活」</text>
+
+  <!-- Center Human Bottleneck -->
+  <circle cx="311" cy="322" r="52" fill="#FAF9F5" stroke="#C96442" stroke-width="2.5"/>
+  <circle cx="311" cy="306" r="12" fill="none" stroke="#141413" stroke-width="2.2"/>
+  <path d="M 290 340 C 292 326, 330 326, 332 340" fill="none" stroke="#141413" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="311" y="362" text-anchor="middle" class="badge-text" fill="#C96442">注意力瓶颈</text>
+
+  <!-- Arrows pointing inward to human -->
+  <line x1="210" y1="252" x2="266" y2="290" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="412" y1="252" x2="356" y2="290" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="202" y1="328" x2="256" y2="325" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="420" y1="328" x2="366" y2="325" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+  <line x1="311" y1="406" x2="311" y2="378" stroke="#C96442" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrow-terra)"/>
+
+  <!-- Left panel bottom caption -->
+  <rect x="96" y="486" width="430" height="38" rx="8" fill="#FAF9F5" opacity="0.85"/>
+  <text x="311" y="510" text-anchor="middle" class="small" fill="#9E4A2D">忙活一天下来，分不清到底是谁在给谁打工</text>
+
+  <!-- Right Panel: Async Farming -->
+  <rect x="622" y="112" width="534" height="432" rx="16" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="889" y="152" text-anchor="middle" class="card-title">种菜收菜 · 异步并发</text>
+  <text x="889" y="176" text-anchor="middle" class="small">先做深单个 Agent 可信度，再把高层目标并发撒出去</text>
+
+  <!-- Top Goal Box -->
+  <rect x="739" y="200" width="300" height="48" rx="10" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="2"/>
+  <text x="889" y="229" text-anchor="middle" class="label">早上种菜：定好高层目标与边界</text>
+
+  <!-- Fan-out arrows -->
+  <path d="M 889 248 L 889 268 M 704 268 L 1074 268" stroke="#2E5E5A" stroke-width="1.8" fill="none"/>
+  <line x1="704" y1="268" x2="704" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="827" y1="268" x2="827" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="951" y1="268" x2="951" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+  <line x1="1074" y1="268" x2="1074" y2="294" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+
+  <!-- 4 Parallel Autonomous Tracks -->
+  <rect x="650" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="704" y="330" text-anchor="middle" class="label">市场调研</text>
+  <text x="704" y="352" text-anchor="middle" class="small">竞品分析</text>
+  <rect x="668" y="364" width="72" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="704" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">自主运行</text>
+
+  <rect x="773" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="827" y="330" text-anchor="middle" class="label">技术原型</text>
+  <text x="827" y="352" text-anchor="middle" class="small">代码实现</text>
+  <rect x="791" y="364" width="72" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="827" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">交叉复查</text>
+
+  <rect x="897" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="951" y="330" text-anchor="middle" class="label">视觉设计</text>
+  <text x="951" y="352" text-anchor="middle" class="small">交互出图</text>
+  <rect x="915" y="364" width="72" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="951" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">多版迭代</text>
+
+  <rect x="1020" y="298" width="108" height="94" rx="10" fill="#FAF9F5" stroke="#3B6E68" stroke-width="1.5"/>
+  <text x="1074" y="330" text-anchor="middle" class="label">自动 QA</text>
+  <text x="1074" y="352" text-anchor="middle" class="small">端到端自检</text>
+  <rect x="1038" y="364" width="72" height="18" rx="9" fill="#DCEAE5"/>
+  <text x="1074" y="377" text-anchor="middle" class="badge-text" fill="#2E5E5A">带证交付</text>
+
+  <!-- Converge arrows -->
+  <path d="M 704 392 L 704 412 L 1074 412 L 1074 392 M 827 392 L 827 412 M 951 392 L 951 412" stroke="#2E5E5A" stroke-width="1.8" fill="none"/>
+  <line x1="889" y1="412" x2="889" y2="434" stroke="#2E5E5A" stroke-width="1.8" marker-end="url(#arrow-sage)"/>
+
+  <!-- Harvest Box -->
+  <rect x="724" y="438" width="330" height="44" rx="10" fill="#2E5E5A"/>
+  <text x="889" y="465" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5">晚点收菜：验收成熟产出，继续照料半成品</text>
+
+  <!-- Right panel bottom caption -->
+  <text x="889" y="512" text-anchor="middle" class="small" fill="#244B48">pstack / tstack / gstack · 一个人调动一个小团队的并行执行力</text>
+
+  <!-- Bottom unified summary pill -->
+  <rect x="44" y="566" width="1112" height="46" rx="23" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="594" text-anchor="middle" class="footer-text">核心跃迁：人不再按工种切碎自己的 24 小时，而是像团队负责人一样定义目标、并行推进、异步收菜</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Noto Serif SC", "Songti SC", Georgia, serif; font-size: 32px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 15px; fill: #73726C; letter-spacing: 0.04em; }
+      .tier-en { font-family: "Newsreader", Georgia, serif; font-size: 24px; font-weight: 600; }
+      .tier-zh { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 16px; font-weight: 600; fill: #141413; }
+      .small { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 13.5px; fill: #5E5D59; }
+      .chip { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 12.5px; font-weight: 500; fill: #141413; }
+      .axis { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 13px; font-weight: 600; fill: #73726C; }
+      .footer-text { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 15px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arr-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#9C9A92"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <!-- Header -->
+  <text x="600" y="56" text-anchor="middle" class="title">约束条件已经变了，别还在旧可行域里求最优解</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle">EXPANDING THE INDIVIDUAL FEASIBLE REGION · SCALE SPEED → THROUGHPUT → AMBITION</text>
+
+  <!-- Subtle Axes -->
+  <line x1="88" y1="528" x2="88" y2="124" stroke="#C2C0B6" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <line x1="88" y1="528" x2="1136" y2="528" stroke="#C2C0B6" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="72" y="138" text-anchor="end" class="axis" transform="rotate(-90 72 138)">目标野心与跨界尺度</text>
+  <text x="1126" y="550" text-anchor="end" class="axis">可调动的执行杠杆（单人 → 百个 Agent）</text>
+
+  <!-- Zone 3 (Outer): Scale Ambition -->
+  <rect x="122" y="128" width="992" height="384" rx="22" fill="#F9EAE1" stroke="#C96442" stroke-width="2.2"/>
+  <text x="748" y="176" class="tier-en" fill="#C96442">03 · Scale Ambition</text>
+  <text x="748" y="204" class="tier-zh">新可行域：过去觉得跟自己毫无关系的事</text>
+  <text x="748" y="230" class="small">执行成本降了几个数量级，曾经因为缺人、缺技能、</text>
+  <text x="748" y="250" class="small">周期太长而被直接砍掉或没想过的事，现在可重算</text>
+
+  <!-- Example chips in outer frontier -->
+  <rect x="748" y="274" width="144" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="820" y="295" text-anchor="middle" class="chip">独立完成一款游戏</text>
+
+  <rect x="906" y="274" width="156" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="984" y="295" text-anchor="middle" class="chip">设计消费品与独立站</text>
+
+  <rect x="748" y="318" width="144" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="820" y="339" text-anchor="middle" class="chip">拍一部动画短片</text>
+
+  <rect x="906" y="318" width="156" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="984" y="339" text-anchor="middle" class="chip">跨界研究科学问题</text>
+
+  <rect x="748" y="374" width="332" height="100" rx="12" fill="#FAF9F5" stroke="#E0C3B4" stroke-width="1.2"/>
+  <text x="768" y="400" font-family="DM Sans, PingFang SC, sans-serif" font-size="13.5" font-weight="600" fill="#C96442">供给爆炸后的真正壁垒</text>
+  <text x="768" y="424" class="small">• 普适 Taste 会被训练数据对齐吸收，沦为新 AI 味</text>
+  <text x="768" y="448" class="small">• 真正值钱的是真需求判断、领域深度与个人取舍</text>
+
+  <!-- Zone 2 (Middle): Scale Throughput -->
+  <rect x="122" y="232" width="590" height="280" rx="18" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="448" y="378" font-family="Newsreader, Georgia, serif" font-size="21" font-weight="600" fill="#2E5E5A">02 · Scale Throughput</text>
+  <text x="448" y="406" class="tier-zh">并行推进多条战线</text>
+  <text x="448" y="432" class="small">过去 1 个人只能推 1 件事</text>
+  <text x="448" y="454" class="small">现在同时跑 10 件事</text>
+  <text x="448" y="476" class="small">逐步摆脱对多个岗位的依赖</text>
+
+  <!-- Zone 1 (Inner): Scale Speed / Old Backlog -->
+  <rect x="122" y="352" width="308" height="160" rx="14" fill="#F0EEE6" stroke="#87867F" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="146" y="388" class="tier-en" fill="#5E5D59">01 · Scale Speed</text>
+  <text x="146" y="414" class="tier-zh">旧 Backlog（旧约束可行域）</text>
+  <text x="146" y="438" class="small">过去 1 天的活，现在 1 小时干完</text>
+  <text x="146" y="460" class="small">只抠这层，只是升级成更高效的牛马</text>
+  <rect x="146" y="474" width="166" height="24" rx="12" fill="#E8E6DC"/>
+  <text x="229" y="490" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#5E5D59">按旧生产力筛选过的任务池</text>
+
+  <!-- Clean Diagonal Breakthrough Arrow through open whitespace -->
+  <path d="M 276 346 Q 430 226 728 178" fill="none" stroke="#C96442" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arr-up)"/>
+  <rect x="366" y="246" width="184" height="26" rx="13" fill="#FAF9F5" stroke="#C96442" stroke-width="1.2"/>
+  <text x="458" y="264" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="12.5" font-weight="600" fill="#C96442">执行成本暴降 · 突破旧可行域</text>
+
+  <!-- Bottom unified summary pill -->
+  <rect x="44" y="574" width="1112" height="44" rx="22" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="601" text-anchor="middle" class="footer-text">跨领域学习的 ROI 比过去高得多：多建一点认知、多懂几个真问题，都能直接转化为调动 AI 的杠杆</text>
+</svg>

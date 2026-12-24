@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Noto Serif SC", "Songti SC", Georgia, serif; font-size: 32px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; font-size: 15px; fill: #73726C; letter-spacing: 0.04em; }
+      .card-title { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 19px; font-weight: 600; fill: #141413; }
+      .label { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 15px; font-weight: 500; fill: #141413; }
+      .small { font-family: "DM Sans", "PingFang SC", "Hiragino Sans GB", sans-serif; font-size: 13px; fill: #5E5D59; }
+      .tag { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 12px; font-weight: 600; }
+      .footer-text { font-family: "DM Sans", "PingFang SC", sans-serif; font-size: 15px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#141413"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#2E5E5A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <!-- Header -->
+  <text x="600" y="56" text-anchor="middle" class="title">用训练模型的思路，管住随机系统的并发产出</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle">TREAT PARALLEL AGENTS LIKE STOCHASTIC ML MODELS · LOCK TARGETS &amp; ISOLATE EVALUATION</text>
+
+  <!-- Top Contrast Banner: Why Manual Review Breaks -->
+  <rect x="44" y="106" width="1112" height="58" rx="12" fill="#F8E7DE" stroke="#C96442" stroke-width="1.5"/>
+  <text x="72" y="131" class="tag" fill="#C96442">反面陷阱 · 人肉验收天花板</text>
+  <text x="72" y="152" class="small" fill="#5E4236">单个 Agent 30 分钟干完、你花 10 分钟逐行审 → 同时跑 3 个即满负荷；靠 Prompt 不断叠过程禁令永远写不完</text>
+  <rect x="942" y="119" width="194" height="32" rx="16" fill="#C96442"/>
+  <text x="1039" y="140" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="13" font-weight="600" fill="#FAF9F5">100 台电机堵在 1 个质检员</text>
+
+  <!-- Main Flow Container -->
+  <!-- Stage 1: Spec + Parallel Agents -->
+  <rect x="44" y="192" width="336" height="346" rx="16" fill="#F5EADB" stroke="#C5985A" stroke-width="2"/>
+  <text x="212" y="230" text-anchor="middle" class="card-title">1. 目标与并发执行</text>
+  <text x="212" y="253" text-anchor="middle" class="small">锁死目标与约束，过程交给 Agent 自己重写</text>
+
+  <rect x="72" y="274" width="280" height="48" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <text x="212" y="303" text-anchor="middle" class="label">高层 Spec · 边界条件 · 可见测试</text>
+
+  <line x1="212" y1="322" x2="212" y2="348" stroke="#141413" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <!-- Stacked Agent Cards -->
+  <rect x="92" y="366" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.2" opacity="0.6"/>
+  <rect x="82" y="358" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.4" opacity="0.8"/>
+  <rect x="72" y="350" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#141413" stroke-width="1.8"/>
+  <text x="202" y="381" text-anchor="middle" class="label">并发 Agent 集群（随机系统）</text>
+  <text x="202" y="404" text-anchor="middle" class="small">多路探索 · 自主迭代 · 不靠逐行盯防</text>
+
+  <!-- Self iteration loop hint -->
+  <rect x="72" y="458" width="280" height="58" rx="10" fill="#FAF9F5" opacity="0.85"/>
+  <text x="212" y="483" text-anchor="middle" class="small" fill="#9E4A2D">拒绝轻信 Agent 自评「我已经搞定了」</text>
+  <text x="212" y="503" text-anchor="middle" class="small">Agent 只要看得到考题，就会天然迎合考题</text>
+
+  <!-- Center Holdout Isolation Wall -->
+  <line x1="463" y1="192" x2="463" y2="538" stroke="#C96442" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="395" y="216" width="136" height="58" rx="10" fill="#FAF9F5" stroke="#C96442" stroke-width="2"/>
+  <text x="463" y="241" text-anchor="middle" class="tag" fill="#C96442">Holdout 隔离墙</text>
+  <text x="463" y="261" text-anchor="middle" class="small">干活时绝不可见</text>
+
+  <!-- Arrow across Holdout Wall -->
+  <line x1="380" y1="365" x2="544" y2="365" stroke="#141413" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <rect x="415" y="334" width="96" height="22" rx="6" fill="#FAF9F5"/>
+  <text x="463" y="349" text-anchor="middle" class="small">交付候选产出</text>
+
+  <!-- Feedback Loop (Score only, no test leakage) -->
+  <path d="M 730 538 L 730 554 L 212 554 L 212 541" fill="none" stroke="#C96442" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr-terra)"/>
+  <rect x="342" y="542" width="260" height="22" rx="6" fill="#FAF9F5"/>
+  <text x="472" y="557" text-anchor="middle" class="tag" fill="#C96442">翻车复盘：改环境与评估标准，别骂模型</text>
+
+  <!-- Stage 2: Isolated Verification -->
+  <rect x="550" y="192" width="366" height="346" rx="16" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="733" y="230" text-anchor="middle" class="card-title">2. 隔离验证 · 外置裁判</text>
+  <text x="733" y="253" text-anchor="middle" class="small">测试集与 Benchmark 说了算，主观感觉不算数</text>
+
+  <!-- Sub-card A: Code & Algo -->
+  <rect x="578" y="274" width="310" height="104" rx="12" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="1.6"/>
+  <rect x="594" y="288" width="96" height="22" rx="11" fill="#DCEAE5"/>
+  <text x="642" y="303" text-anchor="middle" class="tag" fill="#2E5E5A">代码 / 算法</text>
+  <text x="594" y="334" class="label">端到端测试 · Holdout 考题 · 交叉验证</text>
+  <text x="594" y="359" class="small">约定很简单：不许改测试，只要让它通过</text>
+
+  <!-- Sub-card B: Open tasks -->
+  <rect x="578" y="396" width="310" height="104" rx="12" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="1.6"/>
+  <rect x="594" y="410" width="96" height="22" rx="11" fill="#DCEAE5"/>
+  <text x="642" y="425" text-anchor="middle" class="tag" fill="#2E5E5A">设计 / 调研</text>
+  <text x="594" y="456" class="label">外部参照系 · 真实用户与点击留存</text>
+  <text x="594" y="481" class="small">没法写单测，也绝不让干活的 Agent 当裁判</text>
+
+  <!-- Arrow to Output -->
+  <line x1="916" y1="365" x2="964" y2="365" stroke="#2E5E5A" stroke-width="2.2" marker-end="url(#arr-sage)"/>
+
+  <!-- Stage 3: Verified Output -->
+  <rect x="968" y="232" width="188" height="266" rx="16" fill="#141413"/>
+  <circle cx="1062" cy="296" r="28" fill="#2E5E5A"/>
+  <path d="M 1049 296 L 1058 305 L 1076 286" fill="none" stroke="#FAF9F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1062" y="356" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#FAF9F5">可信高并发产出</text>
+  <text x="1062" y="388" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="13" fill="#C2C0B6">掷骰子在 Benchmark 上</text>
+  <text x="1062" y="408" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="13" fill="#C2C0B6">跑赢了模型，就上线掷骰子</text>
+  <line x1="1004" y1="432" x2="1120" y2="432" stroke="#3D3D3A" stroke-width="1"/>
+  <text x="1062" y="460" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="12.5" fill="#D97757">管 Agent 不能靠 PUA</text>
+  <text x="1062" y="480" text-anchor="middle" font-family="DM Sans, PingFang SC, sans-serif" font-size="12.5" fill="#D97757">只靠目标与硬验收说话</text>
+
+  <!-- Bottom unified summary pill -->
+  <rect x="44" y="574" width="1112" height="44" rx="22" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="601" text-anchor="middle" class="footer-text">警惕指标错配：写歪一个 Benchmark，Agent 只会极其高效地把错误指标刷到满分</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Newsreader", Georgia, serif; font-size: 34px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; fill: #73726C; letter-spacing: 0.05em; }
+      .card-title { font-family: "DM Sans", -apple-system, sans-serif; font-size: 19px; font-weight: 600; fill: #141413; }
+      .label { font-family: "DM Sans", -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; fill: #141413; }
+      .small { font-family: "DM Sans", -apple-system, sans-serif; font-size: 12.5px; fill: #5E5D59; }
+      .tag { font-family: "DM Sans", -apple-system, sans-serif; font-size: 12px; font-weight: 600; }
+      .footer-text { font-family: "DM Sans", -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#141413"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#2E5E5A"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <text x="600" y="54" text-anchor="middle" class="title">Control Parallel Agents Like Training ML Models</text>
+  <text x="600" y="80" text-anchor="middle" class="subtitle">STOCHASTIC EXECUTION · ISOLATED HOLDOUT EVALUATION · HARD BENCHMARKS</text>
+
+  <rect x="44" y="106" width="1112" height="58" rx="12" fill="#F8E7DE" stroke="#C96442" stroke-width="1.5"/>
+  <text x="72" y="130" class="tag" fill="#C96442">WHY MANUAL REVIEW BREAKS</text>
+  <text x="72" y="151" class="small" fill="#5E4236">30 min per agent run + 10 min manual review = maxed out at 3 agents. Stacking prompt rules never catches every edge case.</text>
+  <rect x="920" y="119" width="216" height="32" rx="16" fill="#C96442"/>
+  <text x="1028" y="140" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" font-weight="600" fill="#FAF9F5">100 Motors, 1 Human Inspector</text>
+
+  <!-- Stage 1 -->
+  <rect x="44" y="192" width="336" height="346" rx="16" fill="#F5EADB" stroke="#C5985A" stroke-width="2"/>
+  <text x="212" y="230" text-anchor="middle" class="card-title">1. Target &amp; Parallel Execution</text>
+  <text x="212" y="253" text-anchor="middle" class="small">Lock goals and bounds; leave implementation to agents</text>
+
+  <rect x="72" y="274" width="280" height="48" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.5"/>
+  <text x="212" y="303" text-anchor="middle" class="label">Spec · Constraints · Visible Tests</text>
+
+  <line x1="212" y1="322" x2="212" y2="348" stroke="#141413" stroke-width="1.8" marker-end="url(#arr-dark)"/>
+
+  <rect x="92" y="366" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.2" opacity="0.6"/>
+  <rect x="82" y="358" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#C5985A" stroke-width="1.4" opacity="0.8"/>
+  <rect x="72" y="350" width="260" height="72" rx="10" fill="#FAF9F5" stroke="#141413" stroke-width="1.8"/>
+  <text x="202" y="381" text-anchor="middle" class="label">Parallel Agents (Stochastic)</text>
+  <text x="202" y="403" text-anchor="middle" class="small">Self-iterate without line-by-line review</text>
+
+  <rect x="72" y="458" width="280" height="58" rx="10" fill="#FAF9F5" opacity="0.85"/>
+  <text x="212" y="482" text-anchor="middle" class="small" fill="#9E4A2D">Never trust an agent's self-reported "Done"</text>
+  <text x="212" y="502" text-anchor="middle" class="small">If it can see the test, it will game the test</text>
+
+  <!-- Holdout Wall -->
+  <line x1="463" y1="192" x2="463" y2="538" stroke="#C96442" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="392" y="216" width="142" height="58" rx="10" fill="#FAF9F5" stroke="#C96442" stroke-width="2"/>
+  <text x="463" y="240" text-anchor="middle" class="tag" fill="#C96442">Holdout Wall</text>
+  <text x="463" y="260" text-anchor="middle" class="small">Hidden during work</text>
+
+  <line x1="380" y1="365" x2="544" y2="365" stroke="#141413" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <rect x="405" y="334" width="116" height="22" rx="6" fill="#FAF9F5"/>
+  <text x="463" y="349" text-anchor="middle" class="small">Candidate Output</text>
+
+  <path d="M 730 538 L 730 554 L 212 554 L 212 541" fill="none" stroke="#C96442" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr-terra)"/>
+  <rect x="315" y="542" width="314" height="22" rx="6" fill="#FAF9F5"/>
+  <text x="472" y="557" text-anchor="middle" class="tag" fill="#C96442">When it fails: fix the environment &amp; eval, don't yell</text>
+
+  <!-- Stage 2 -->
+  <rect x="550" y="192" width="366" height="346" rx="16" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="733" y="230" text-anchor="middle" class="card-title">2. Isolated Verification</text>
+  <text x="733" y="253" text-anchor="middle" class="small">The test set decides, not our gut feeling</text>
+
+  <rect x="578" y="274" width="310" height="104" rx="12" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="1.6"/>
+  <rect x="594" y="288" width="122" height="22" rx="11" fill="#DCEAE5"/>
+  <text x="655" y="303" text-anchor="middle" class="tag" fill="#2E5E5A">CODE / ALGO</text>
+  <text x="594" y="334" class="label">E2E Tests · Holdout · Cross-Validation</text>
+  <text x="594" y="358" class="small">Simple deal: don't edit the test, make it pass</text>
+
+  <rect x="578" y="396" width="310" height="104" rx="12" fill="#FAF9F5" stroke="#2E5E5A" stroke-width="1.6"/>
+  <rect x="594" y="410" width="136" height="22" rx="11" fill="#DCEAE5"/>
+  <text x="662" y="425" text-anchor="middle" class="tag" fill="#2E5E5A">DESIGN / RESEARCH</text>
+  <text x="594" y="456" class="label">Real Users · Clicks &amp; Retention</text>
+  <text x="594" y="480" class="small">Never let the executing agent grade its own work</text>
+
+  <line x1="916" y1="365" x2="964" y2="365" stroke="#2E5E5A" stroke-width="2.2" marker-end="url(#arr-sage)"/>
+
+  <!-- Stage 3 -->
+  <rect x="968" y="232" width="188" height="266" rx="16" fill="#141413"/>
+  <circle cx="1062" cy="296" r="28" fill="#2E5E5A"/>
+  <path d="M 1049 296 L 1058 305 L 1076 286" fill="none" stroke="#FAF9F5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1062" y="354" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="19" font-weight="600" fill="#FAF9F5">Verified Output</text>
+  <text x="1062" y="386" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#C2C0B6">If dice beat our model</text>
+  <text x="1062" y="405" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#C2C0B6">on a trusted benchmark,</text>
+  <text x="1062" y="424" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12.5" fill="#C2C0B6">we ship the dice.</text>
+  <line x1="1004" y1="444" x2="1120" y2="444" stroke="#3D3D3A" stroke-width="1"/>
+  <text x="1062" y="468" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#D97757">No politics or guilt trips —</text>
+  <text x="1062" y="486" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#D97757">only targets and evals work</text>
+
+  <rect x="44" y="574" width="1112" height="44" rx="22" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="601" text-anchor="middle" class="footer-text">Watch out for bad metrics: write a skewed benchmark, and agents will optimize the wrong thing to 100% with ruthless efficiency</text>
+</svg>

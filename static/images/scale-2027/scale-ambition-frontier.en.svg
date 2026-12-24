@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F5; }
+      .title { font-family: "Newsreader", Georgia, serif; font-size: 30px; font-weight: 600; fill: #141413; }
+      .subtitle { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; fill: #73726C; letter-spacing: 0.05em; }
+      .tier-en { font-family: "Newsreader", Georgia, serif; font-size: 22px; font-weight: 600; }
+      .tier-zh { font-family: "DM Sans", -apple-system, sans-serif; font-size: 15.5px; font-weight: 600; fill: #141413; }
+      .small { font-family: "DM Sans", -apple-system, sans-serif; font-size: 13px; fill: #5E5D59; }
+      .chip { font-family: "DM Sans", -apple-system, sans-serif; font-size: 12.5px; font-weight: 500; fill: #141413; }
+      .axis { font-family: "DM Sans", -apple-system, sans-serif; font-size: 12.5px; font-weight: 600; fill: #73726C; }
+      .footer-text { font-family: "DM Sans", -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; fill: #141413; }
+    </style>
+    <marker id="arr-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#C96442"/>
+    </marker>
+    <marker id="arr-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 9 5 L 1 8 z" fill="#9C9A92"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="640" rx="16" class="bg"/>
+
+  <text x="600" y="54" text-anchor="middle" class="title">The Constraints Changed — Stop Optimizing the Old Feasible Region</text>
+  <text x="600" y="80" text-anchor="middle" class="subtitle">EXPANDING INDIVIDUAL CAPABILITY · SCALE SPEED → SCALE THROUGHPUT → SCALE AMBITION</text>
+
+  <line x1="88" y1="528" x2="88" y2="124" stroke="#C2C0B6" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <line x1="88" y1="528" x2="1136" y2="528" stroke="#C2C0B6" stroke-width="1.5" marker-end="url(#arr-axis)"/>
+  <text x="72" y="138" text-anchor="end" class="axis" transform="rotate(-90 72 138)">Ambition &amp; Cross-Domain Scope</text>
+  <text x="1126" y="550" text-anchor="end" class="axis">Execution Leverage (1 Person → 100 Agents)</text>
+
+  <!-- Zone 3 -->
+  <rect x="122" y="128" width="992" height="384" rx="22" fill="#F9EAE1" stroke="#C96442" stroke-width="2.2"/>
+  <text x="748" y="174" class="tier-en" fill="#C96442">03 · Scale Ambition</text>
+  <text x="748" y="201" font-family="DM Sans, -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#141413">New Feasible Region: Ideas Never Considered</text>
+  <text x="748" y="226" class="small">Execution costs dropped by orders of magnitude. Re-evaluate</text>
+  <text x="748" y="246" class="small">projects you cut for lack of skills, headcount, or time.</text>
+
+  <rect x="748" y="270" width="150" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="823" y="291" text-anchor="middle" class="chip">Build an indie game</text>
+
+  <rect x="910" y="270" width="170" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="995" y="291" text-anchor="middle" class="chip">Launch a physical brand</text>
+
+  <rect x="748" y="314" width="150" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="823" y="335" text-anchor="middle" class="chip">Make a short film</text>
+
+  <rect x="910" y="314" width="170" height="32" rx="16" fill="#FAF9F5" stroke="#D97757" stroke-width="1.2"/>
+  <text x="995" y="335" text-anchor="middle" class="chip">Research new science</text>
+
+  <rect x="748" y="372" width="332" height="102" rx="12" fill="#FAF9F5" stroke="#E0C3B4" stroke-width="1.2"/>
+  <text x="768" y="398" font-family="DM Sans, sans-serif" font-size="13.5" font-weight="600" fill="#C96442">What Actually Matters After Supply Explodes</text>
+  <text x="768" y="422" class="small">• Generic "good taste" gets learned into AI slop</text>
+  <text x="768" y="444" class="small">• Real demand judgment, domain depth &amp; personal</text>
+  <text x="768" y="462" class="small">  tradeoffs decide what is worth building</text>
+
+  <!-- Zone 2 -->
+  <rect x="122" y="232" width="590" height="280" rx="18" fill="#DCEAE5" stroke="#3B6E68" stroke-width="2"/>
+  <text x="448" y="378" font-family="Newsreader, Georgia, serif" font-size="21" font-weight="600" fill="#2E5E5A">02 · Scale Throughput</text>
+  <text x="448" y="406" class="tier-zh">Run Parallel Tracks</text>
+  <text x="448" y="432" class="small">1 task at a time → 10 in parallel</text>
+  <text x="448" y="454" class="small">Break dependence on multiple</text>
+  <text x="448" y="474" class="small">separate specialized roles</text>
+
+  <!-- Zone 1 -->
+  <rect x="122" y="352" width="308" height="160" rx="14" fill="#F0EEE6" stroke="#87867F" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="146" y="388" class="tier-en" fill="#5E5D59">01 · Scale Speed</text>
+  <text x="146" y="414" class="tier-zh">Old Backlog (Old Region)</text>
+  <text x="146" y="438" class="small">1 day of work → 1 hour</text>
+  <text x="146" y="460" class="small">Only makes you a faster workhorse</text>
+  <rect x="146" y="474" width="214" height="24" rx="12" fill="#E8E6DC"/>
+  <text x="253" y="490" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="600" fill="#5E5D59">Pre-filtered by old productivity</text>
+
+  <!-- Diagonal Arrow -->
+  <path d="M 276 346 Q 430 226 728 178" fill="none" stroke="#C96442" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arr-up)"/>
+  <rect x="346" y="246" width="224" height="26" rx="13" fill="#FAF9F5" stroke="#C96442" stroke-width="1.2"/>
+  <text x="458" y="264" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" font-weight="600" fill="#C96442">Break Out of the Old Backlog</text>
+
+  <rect x="44" y="574" width="1112" height="44" rx="22" fill="#F0EEE6" stroke="#C2C0B6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="600" y="601" text-anchor="middle" class="footer-text">The ROI of cross-domain learning is much higher now: every real problem you understand becomes leverage for your agents</text>
+</svg>
