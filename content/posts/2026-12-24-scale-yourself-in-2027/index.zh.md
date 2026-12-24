@@ -8,6 +8,7 @@ summary: "发动机换了好几代，我们脑子里的旧分工还在。2027 �
 ShowToc: true
 TocOpen: false
 math: false
+christmas: true
 ---
 
 <figure>

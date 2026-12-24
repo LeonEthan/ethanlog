@@ -8,6 +8,7 @@ summary: "The engine has been upgraded several generations, yet the old division
 ShowToc: true
 TocOpen: false
 math: false
+christmas: true
 ---
 
 <figure>
