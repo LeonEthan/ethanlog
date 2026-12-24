@@ -1,0 +1,30 @@
+{{- /* Google Fonts: Newsreader (Anthropic Serif-like editorial display serif), DM Sans (Anthropic Sans-like wide grotesque body & UI), Noto Serif SC (CJK headings), JetBrains Mono (code) */ -}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet">
+
+{{- /* MathJax 3 support */ -}}
+{{- if or (and site.Params.math (ne .Params.math false)) .Params.math -}}
+<script>
+  MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      processEnvironments: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+
+  window.addEventListener('load', () => {
+    document.querySelectorAll('mjx-container').forEach((el) => {
+      if (el.parentElement) {
+        el.parentElement.classList.add('has-jax');
+      }
+    });
+  });
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{{- end -}}

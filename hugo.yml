@@ -1,0 +1,194 @@
+baseURL: "https://ethanslog-66e.pages.dev/"
+title: "Ethan's Log"
+theme: "PaperMod"
+
+defaultContentLanguage: "en"
+defaultContentLanguageInSubdir: false
+
+# Accurate word count and reading time for Chinese + English posts
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+pagination:
+  pagerSize: 10
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # Required for client-side search (Fuse.js)
+
+permalinks:
+  posts: "/posts/:slugorcontentbasename/"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ["$$", "$$"]
+            - ["\\[", "\\]"]
+          inline:
+            - ["$", "$"]
+            - ["\\(", "\\)"]
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: false
+    style: monokai
+
+params:
+  env: production
+  title: "Ethan's Log"
+  description: "Documenting my learning notes, engineering thoughts, and technical deep dives."
+  keywords: ["Blog", "Tech", "Notes", "Engineering", "AI", "ADE", "Agents"]
+  author: "Ethan"
+  DateFormat: "January 2, 2006"
+  defaultTheme: auto # auto | light | dark
+  disableThemeToggle: false
+  disableLangToggle: true
+  displayFullLangName: true
+
+  mainSections:
+    - posts
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: false
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  ShowToc: true
+  TocOpen: false
+  comments: false
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  hidemeta: false
+  hideSummary: false
+  math: false
+
+  assets:
+    favicon: "favicon.svg"
+    favicon16x16: "favicon-16x16.png"
+    favicon32x32: "favicon-32x32.png"
+    apple_touch_icon: "apple-touch-icon.png"
+    safari_pinned_tab: "favicon.svg"
+    theme_color: "#FAF9F5"
+    msapplication_TileColor: "#FAF9F5"
+
+  label:
+    text: "Ethan's Log"
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/LeonEthan"
+    - name: x
+      url: "https://x.com/Leon920717"
+    - name: email
+      url: "mailto:czlbou2012@gmail.com"
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 1
+    ignoreLocation: true
+    limit: 15
+    keys:
+      - title
+      - permalink
+      - summary
+      - content
+
+languages:
+  en:
+    weight: 1
+    locale: "en-US"
+    label: "EN"
+    title: "Ethan's Log"
+    params:
+      languageAltTitle: "English"
+      description: "Documenting learning notes, engineering reflections, and technical deep dives on AI coding and agent systems."
+      DateFormat: "January 2, 2006"
+      homeInfoParams:
+        Title: "👋 Welcome to Ethan's Log"
+        Content: >
+          Hi, I'm Ethan. I document my learning notes, engineering reflections, and technical deep dives here.
+    menu:
+      main:
+        - identifier: posts
+          name: Posts
+          url: /
+          weight: 10
+        - identifier: archive
+          name: Archive
+          url: /archives/
+          weight: 20
+        - identifier: search
+          name: Search
+          url: /search/
+          weight: 30
+        - identifier: tags
+          name: Tags
+          url: /tags/
+          weight: 40
+        - identifier: faq
+          name: FAQ
+          url: /faq/
+          weight: 50
+
+  zh:
+    weight: 2
+    locale: "zh-CN"
+    label: "中文"
+    title: "Ethan's Log"
+    params:
+      languageAltTitle: "简体中文"
+      description: "记录 Ethan 的学习笔记、工程思考与 AI Coding / Agent 编排深度综述。"
+      DateFormat: "2006-01-02"
+      homeInfoParams:
+        Title: "👋 欢迎来到 Ethan's Log"
+        Content: >
+          你好，我是 Ethan。这里记录我的学习笔记、工程思考，以及关于 AI Coding 与 Agent 系统架构的深度综述。
+    menu:
+      main:
+        - identifier: posts
+          name: 文章
+          url: /
+          weight: 10
+        - identifier: archive
+          name: 归档
+          url: /archives/
+          weight: 20
+        - identifier: search
+          name: 搜索
+          url: /search/
+          weight: 30
+        - identifier: tags
+          name: 标签
+          url: /tags/
+          weight: 40
+        - identifier: faq
+          name: FAQ
+          url: /faq/
+          weight: 50
+
+taxonomies:
+  tag: tags

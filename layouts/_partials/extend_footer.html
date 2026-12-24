@@ -1,0 +1,131 @@
+<script>
+  (function () {
+    const hasMermaid = () => document.querySelectorAll('pre.mermaid').length > 0;
+    if (!hasMermaid()) return;
+
+    const getThemeConfig = () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      return {
+        startOnLoad: false,
+        securityLevel: 'loose',
+        theme: 'base',
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true,
+          curve: 'basis'
+        },
+        sequence: {
+          useMaxWidth: true,
+          diagramMarginX: 20,
+          diagramMarginY: 14,
+          boxMargin: 10,
+          messageMargin: 34
+        },
+        themeVariables: isDark
+          ? {
+              background: '#141413',
+              primaryColor: '#1F1E1B',
+              primaryTextColor: '#FAF9F5',
+              primaryBorderColor: '#D97757',
+              secondaryColor: '#24231F',
+              secondaryTextColor: '#FAF9F5',
+              secondaryBorderColor: '#4A4741',
+              tertiaryColor: '#141413',
+              tertiaryTextColor: '#DDDAD0',
+              tertiaryBorderColor: '#3A3834',
+              lineColor: '#8A867D',
+              textColor: '#DDDAD0',
+              actorBkg: '#1F1E1B',
+              actorBorder: '#D97757',
+              actorTextColor: '#FAF9F5',
+              actorLineColor: '#4A4741',
+              signalColor: '#DDDAD0',
+              signalTextColor: '#FAF9F5',
+              labelBoxBkgColor: '#1F1E1B',
+              labelBoxBorderColor: '#3A3834',
+              labelTextColor: '#FAF9F5',
+              noteBkgColor: '#26211D',
+              noteBorderColor: '#D97757',
+              noteTextColor: '#FAF9F5',
+              clusterBkg: '#1B1A18',
+              clusterBorder: '#3A3834',
+              edgeLabelBackground: '#141413',
+              fontFamily: '"DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif',
+              fontSize: '14px'
+            }
+          : {
+              background: '#FAF9F5',
+              primaryColor: '#F0EEE6',
+              primaryTextColor: '#141413',
+              primaryBorderColor: '#C96442',
+              secondaryColor: '#F5EFE9',
+              secondaryTextColor: '#141413',
+              secondaryBorderColor: '#D6D3C9',
+              tertiaryColor: '#FAF9F5',
+              tertiaryTextColor: '#262522',
+              tertiaryBorderColor: '#D6D3C9',
+              lineColor: '#6B6962',
+              textColor: '#262522',
+              actorBkg: '#F0EEE6',
+              actorBorder: '#C96442',
+              actorTextColor: '#141413',
+              actorLineColor: '#C8C4B8',
+              signalColor: '#262522',
+              signalTextColor: '#141413',
+              labelBoxBkgColor: '#F0EEE6',
+              labelBoxBorderColor: '#D6D3C9',
+              labelTextColor: '#141413',
+              noteBkgColor: '#F5ECE6',
+              noteBorderColor: '#C96442',
+              noteTextColor: '#141413',
+              clusterBkg: '#F4F2EA',
+              clusterBorder: '#DFDCD2',
+              edgeLabelBackground: '#FAF9F5',
+              fontFamily: '"DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif',
+              fontSize: '14px'
+            }
+      };
+    };
+
+    const renderMermaid = async () => {
+      if (!window.mermaid) return;
+      const nodes = document.querySelectorAll('pre.mermaid');
+      nodes.forEach((el) => {
+        if (!el.dataset.mermaidSrc) {
+          el.dataset.mermaidSrc = el.textContent;
+        } else {
+          el.removeAttribute('data-processed');
+          el.textContent = el.dataset.mermaidSrc;
+        }
+      });
+      window.mermaid.initialize(getThemeConfig());
+      await window.mermaid.run({ nodes });
+    };
+
+    const initMermaid = () => {
+      renderMermaid();
+      new MutationObserver((mutations) => {
+        if (mutations.some((m) => m.attributeName === 'data-theme')) {
+          renderMermaid();
+        }
+      }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    };
+
+    const sources = [
+      '{{ "js/mermaid.min.js" | relURL }}',
+      'https://unpkg.com/mermaid@11/dist/mermaid.min.js',
+      'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js'
+    ];
+
+    const loadScript = (idx) => {
+      if (idx >= sources.length) return;
+      const script = document.createElement('script');
+      script.src = sources[idx];
+      script.onload = initMermaid;
+      script.onerror = () => loadScript(idx + 1);
+      document.head.appendChild(script);
+    };
+
+    loadScript(0);
+  })();
+</script>

@@ -1,0 +1,817 @@
+/* ==========================================================================
+   Ethan's Log — Anthropic Editorial Blog Theme
+   Unified Warm Ivory (#FAF9F5) / Obsidian (#141413) + Terracotta (#D97757)
+   ========================================================================== */
+
+:root {
+    --nav-width: 1120px;
+    --main-width: 720px;
+    --header-height: 76px;
+    --radius: 12px;
+
+    /* Authentic Anthropic claude.com neutral scale */
+    --theme: #FAF9F5;
+    --entry: #FAF9F5;
+    --surface: #F0EEE6;
+    --surface-hover: #E8E6DC;
+    --primary: #141413;
+    --content: #141413;
+    --secondary: #5E5D59;
+    --muted: #73726C;
+    --tertiary: #D1CFC5;
+    --border: #E8E6DC;
+    --code-bg: #F0EEE6;
+    --code-block-bg: #1F1E1D;
+
+    /* Signature Anthropic terracotta accent (used sparingly) */
+    --accent: #C96442;
+    --accent-hover: #B25232;
+    --accent-soft: rgba(201, 100, 66, 0.10);
+    --link-underline: #C2C0B6;
+
+    /* Claude.com editorial font pairing:
+       Newsreader (editorial serif headings) + DM Sans (wide grotesque body & UI) */
+    --font-serif: "Newsreader", "Noto Serif SC", "Songti SC", Georgia, serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root[data-theme="dark"] {
+    /* Unified warm obsidian canvas */
+    --theme: #141413;
+    --entry: #141413;
+    --surface: #1F1E1D;
+    --surface-hover: #262624;
+    --primary: #FAF9F5;
+    --content: #E8E6DC;
+    --secondary: #9C9A92;
+    --muted: #87867F;
+    --tertiary: #3D3D3A;
+    --border: #262624;
+    --code-bg: #1F1E1D;
+    --code-block-bg: #0D0D0C;
+
+    --accent: #D97757;
+    --accent-hover: #E58C6F;
+    --accent-soft: rgba(217, 119, 87, 0.14);
+    --link-underline: #4D4C48;
+}
+
+/* Unified single-color canvas across every page */
+html,
+body,
+.list,
+[data-theme="dark"] .list {
+    background: var(--theme);
+    color: var(--content);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+::selection {
+    background: rgba(217, 119, 87, 0.22);
+    color: var(--primary);
+}
+
+[data-theme="dark"] ::selection {
+    background: rgba(217, 119, 87, 0.30);
+    color: var(--primary);
+}
+
+/* ==========================================================================
+   Typography — Anthropic Serif Display & Prose + Crisp Grotesque UI
+   ========================================================================== */
+
+h1, h2, h3, h4,
+.post-title,
+.page-header h1,
+.entry-header h1,
+.entry-header h2,
+.archive-year-header,
+.archive-month-header {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    color: var(--primary);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+code, pre, kbd, samp {
+    font-family: var(--font-mono);
+}
+
+/* ==========================================================================
+   Header & Navigation — Minimalist Grotesque Masthead on Same Canvas
+   ========================================================================== */
+
+.header {
+    background: var(--theme);
+    border-bottom: none;
+    position: static;
+}
+
+.header-nav {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.logo {
+    column-gap: 0.5rem;
+}
+
+.logo a {
+    font-family: var(--font-sans);
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: var(--primary);
+    transition: opacity 0.18s ease;
+}
+
+.logo a:hover {
+    opacity: 0.72;
+}
+
+.menu {
+    column-gap: 28px;
+}
+
+.menu a {
+    font-family: var(--font-sans);
+    font-size: 14.5px;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    color: var(--secondary);
+    transition: color 0.18s ease;
+}
+
+.menu a:hover {
+    color: var(--primary);
+}
+
+.menu .active {
+    color: var(--primary);
+    font-weight: 500;
+    border-bottom: 1.5px solid var(--accent);
+    padding-bottom: 4px;
+    text-decoration: none;
+}
+
+.theme-toggle {
+    color: var(--secondary);
+    transition: color 0.18s ease;
+}
+
+.theme-toggle:hover {
+    color: var(--primary);
+}
+
+/* ==========================================================================
+   Main Container Spacing — Generous Anthropic Editorial Breathing Room
+   ========================================================================== */
+
+.main {
+    padding-top: 44px;
+    padding-bottom: 72px;
+}
+
+/* ==========================================================================
+   Home Hero & Post Index — Seamless, Unboxed, Calm
+   ========================================================================== */
+
+.first-entry.home-info {
+    min-height: auto;
+    margin: 4px 0 52px;
+    padding: 0;
+    border: none;
+    background: transparent;
+}
+
+.first-entry.home-info .entry-header h1 {
+    font-size: 42px;
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.028em;
+}
+
+.first-entry.home-info .entry-content {
+    margin: 16px 0 18px;
+    font-family: var(--font-sans);
+    font-size: 16.5px;
+    line-height: 1.68;
+    color: var(--secondary);
+    max-width: 58ch;
+}
+
+.home-info .social-icons {
+    display: flex;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.home-info .social-icons a {
+    padding: 8px;
+    border-radius: 8px;
+    color: var(--secondary);
+    transition: color 0.18s ease, background-color 0.18s ease;
+}
+
+.home-info .social-icons a:first-of-type {
+    padding-inline-start: 8px;
+    margin-inline-start: -8px;
+}
+
+.home-info .social-icons a:hover {
+    color: var(--accent);
+    background: var(--surface);
+}
+
+.home-info .social-icons a svg {
+    width: 19px;
+    height: 19px;
+}
+
+/* Seamless post entries on unified #FAF9F5 canvas */
+.post-entry {
+    position: relative;
+    padding: 24px 26px;
+    margin: 0 -26px 14px;
+    background: transparent;
+    border: none;
+    border-radius: 14px;
+    box-shadow: none;
+    transition: background-color 0.2s ease;
+}
+
+.post-entry:hover,
+.post-entry:focus-within {
+    background: var(--surface);
+}
+
+.post-entry .entry-header h2 {
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.02em;
+    transition: color 0.18s ease;
+}
+
+.post-entry:hover .entry-header h2 {
+    color: var(--accent);
+}
+
+.post-entry .entry-content {
+    margin: 10px 0 14px;
+    font-family: var(--font-sans);
+    font-size: 15.5px;
+    line-height: 1.68;
+    color: var(--secondary);
+    -webkit-line-clamp: 3;
+}
+
+.entry-footer,
+.post-meta,
+.archive-meta {
+    font-family: var(--font-sans);
+    font-size: 13.5px;
+    color: var(--secondary);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   Single Article — Anthropic Research / Engineering Longform Essay
+   ========================================================================== */
+
+.post-single {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+}
+
+.post-header {
+    margin: 0 auto 30px;
+    padding: 0;
+    border: none;
+}
+
+.post-title {
+    font-size: clamp(2.125rem, 1.75rem + 1.8vw, 3.05rem);
+    font-weight: 500;
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+    margin-bottom: 16px;
+}
+
+.post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 4px;
+    line-height: 1.6;
+}
+
+.post-meta .i18n_list {
+    display: inline-flex;
+    gap: 6px;
+    margin: 0 0 0 4px;
+    padding: 0;
+    list-style: none;
+}
+
+.post-meta .i18n_list a {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: var(--link-underline);
+    text-underline-offset: 0.22em;
+    transition: color 0.16s ease, text-decoration-color 0.16s ease;
+}
+
+.post-meta .i18n_list a:hover {
+    color: var(--accent-hover);
+    text-decoration-color: var(--accent-hover);
+}
+
+/* TOC — Warm Oat Pill Surface (Borderless, Soft 12px Radius) */
+details.toc {
+    margin: 0 0 36px;
+    background: var(--surface);
+    border: none;
+    border-radius: var(--radius);
+}
+
+details.toc summary {
+    padding: 13px 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+details.toc .inner {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.78;
+    padding: 0 20px 16px 34px;
+}
+
+details.toc a {
+    color: var(--secondary);
+    text-decoration: none;
+    transition: color 0.16s ease;
+}
+
+details.toc a:hover {
+    color: var(--accent);
+}
+
+/* Article Body Prose — matches claude.com .text-rich-text--article:
+   Clean wide grotesque sans-serif body + editorial serif headings */
+.post-content {
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+    font-feature-settings: "pnum" on, "lnum" on, "liga" on;
+    font-size: clamp(1.0625rem, 1.03rem + 0.16vw, 1.16rem);
+    line-height: 1.68;
+    color: var(--content);
+    text-wrap: pretty;
+    margin: 28px 0 40px;
+}
+
+html[lang="zh"] .post-content {
+    font-size: 16.5px;
+    line-height: 1.82;
+}
+
+.post-content p {
+    margin-bottom: 1.45em;
+    line-height: inherit;
+}
+
+.post-content li {
+    line-height: inherit;
+    margin-bottom: 0.45em;
+}
+
+.post-content strong {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Section Headings — claude.com .text-rich-text--article serif scale */
+.md-content h2 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.6rem, 1.4rem + 0.9vw, 2.05rem);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 1.8em 0 0.55em;
+    padding: 0;
+    border: none;
+}
+
+.md-content h3 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.22rem, 1.12rem + 0.45vw, 1.48rem);
+    font-weight: 500;
+    line-height: 1.26;
+    letter-spacing: -0.015em;
+    margin: 1.75em 0 0.75em;
+}
+
+.md-content h4 {
+    font-family: var(--font-serif);
+    font-size: clamp(1.05rem, 1rem + 0.2vw, 1.1875rem);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 1.5em 0 0.65em;
+}
+
+.md-content hr {
+    margin: 40px 0;
+    height: 1px;
+    background: var(--border);
+    border: 0;
+}
+
+/* Links — matches claude.com .text-rich-text a */
+.md-content a:not(.anchor) {
+    color: currentColor;
+    text-decoration: underline;
+    text-decoration-color: var(--link-underline);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 0.25s ease, text-decoration-color 0.25s ease;
+}
+
+.md-content a:not(.anchor):hover {
+    color: var(--primary);
+    text-decoration-color: var(--primary);
+}
+
+/* Blockquotes — matches claude.com .text-rich-text--article blockquote */
+.md-content blockquote {
+    margin: 1.75rem 0;
+    padding: 2px 0 2px 24px;
+    border-inline-start: 3px solid var(--tertiary);
+    background: transparent;
+    color: var(--secondary);
+    font-family: var(--font-sans);
+    font-style: normal;
+}
+
+.md-content blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+/* Series / Editorial Callout — Soft Warm Oat Box (No Harsh Accent Stripe) */
+.update-note,
+.update-box {
+    margin: 0 0 2rem 0;
+    padding: 16px 20px;
+    background: var(--surface);
+    border: none;
+    border-radius: var(--radius);
+    font-family: var(--font-sans);
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: var(--content);
+}
+
+.update-note strong,
+.update-box strong {
+    color: var(--primary);
+}
+
+/* Clean Technical Tables — Grotesque Sans, Horizontal Scroll Safe */
+.md-content .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 2rem 0;
+}
+
+.md-content table:not(.highlight table, .gist .highlight) {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    word-break: normal;
+    overflow-wrap: break-word;
+    border-top: 1px solid var(--tertiary);
+    border-bottom: 1px solid var(--tertiary);
+}
+
+.md-content .table-wrap > table:not(.highlight table, .gist .highlight) {
+    margin: 0;
+}
+
+.md-content table:not(.highlight table, .gist .highlight) th,
+.md-content table:not(.highlight table, .gist .highlight) td {
+    min-width: 72px;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    padding: 11px 13px;
+    line-height: 1.58;
+    vertical-align: top;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+.md-content table:not(.highlight table, .gist .highlight) tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.md-content table:not(.highlight table, .gist .highlight) td code {
+    overflow-wrap: anywhere;
+}
+
+.md-content table:not(.highlight table, .gist .highlight) thead th {
+    font-weight: 600;
+    color: var(--primary);
+    border-bottom: 1px solid var(--tertiary);
+    background: var(--surface);
+}
+
+.md-content table:not(.highlight table, .gist .highlight) tbody tr:hover {
+    background: var(--surface);
+}
+
+/* Inline Code & Fenced Code Blocks */
+.post-content :not(pre) > code,
+.md-content :not(pre) > code {
+    padding: 0.12em 0.38em;
+    font-size: 0.82em;
+    background: var(--code-bg);
+    border: none;
+    border-radius: 5px;
+    color: var(--primary);
+}
+
+.md-content pre code {
+    border: none;
+    font-size: 0.82em;
+    line-height: 1.65;
+    padding: 18px 20px;
+    word-break: normal;
+    white-space: pre;
+}
+
+.md-content .highlight:not(table) {
+    border: none;
+    border-radius: var(--radius);
+    box-shadow: none;
+}
+
+/* ==========================================================================
+   Figures, Illustrations & Mermaid — Seamless on Warm Ivory Canvas
+   ========================================================================== */
+
+.post-content figure {
+    margin: 2.2rem auto;
+    text-align: center;
+}
+
+.post-content figure img,
+.post-single img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: var(--radius);
+    border: none;
+    box-shadow: none;
+}
+
+.post-content figure figcaption {
+    margin: 12px auto 0;
+    max-width: 60ch;
+    font-family: var(--font-sans);
+    font-style: normal;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--secondary);
+}
+
+figure.mermaid-figure {
+    margin: 2.2rem auto;
+    padding: 8px 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    overflow-x: auto;
+    text-align: center;
+}
+
+figure.mermaid-figure pre.mermaid {
+    margin: 0;
+    padding: 0;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: var(--content);
+    display: flex;
+    justify-content: center;
+}
+
+figure.mermaid-figure svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   Tags, Share Buttons & Prev/Next Nav
+   ========================================================================== */
+
+.post-tags {
+    margin-top: 24px;
+}
+
+.post-tags a {
+    font-family: var(--font-sans);
+    border-radius: 999px;
+    padding: 0 13px;
+    font-size: 13px;
+    line-height: 30px;
+    background: var(--surface);
+    border: none;
+    color: var(--secondary);
+    transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.post-tags a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+.share-buttons,
+.paginav {
+    background: var(--surface);
+    border: none;
+    border-radius: var(--radius);
+}
+
+.paginav a:hover {
+    background: var(--surface-hover);
+    color: var(--accent);
+}
+
+/* ==========================================================================
+   Archive, Search, Tags & FAQ — Unified Anthropic Surface
+   ========================================================================== */
+
+.page-header {
+    margin-bottom: 32px;
+}
+
+.page-header h1 {
+    font-size: 38px;
+    font-weight: 500;
+}
+
+.archive-year,
+.archive-year:not(:last-of-type),
+.archive-month {
+    border-bottom: none;
+}
+
+.archive-entry {
+    background: transparent;
+    border: none;
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin: 0 -16px 4px;
+    box-shadow: none;
+    transition: background-color 0.16s ease;
+}
+
+.archive-entry:hover {
+    background: var(--surface);
+}
+
+.archive-entry-title {
+    font-family: var(--font-serif);
+    font-size: 19px;
+    font-weight: 500;
+    transition: color 0.16s ease;
+}
+
+.archive-entry:hover .archive-entry-title {
+    color: var(--accent);
+}
+
+#searchbox input {
+    background: var(--surface);
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    font-family: var(--font-sans);
+    padding: 12px 16px;
+    box-shadow: none;
+    transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+#searchbox input:focus {
+    background: var(--theme);
+    border-color: var(--accent);
+    outline: none;
+}
+
+.terms-tags a {
+    font-family: var(--font-sans);
+    background: var(--surface);
+    border: none;
+    border-radius: 999px;
+    box-shadow: none;
+    color: var(--primary);
+    transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.terms-tags a:hover {
+    color: var(--accent);
+    background: var(--accent-soft);
+}
+
+/* FAQ / Q&A — Open Editorial Rhythm, Zero Dividers */
+.qa {
+    margin-bottom: 2rem;
+    padding: 0;
+    border: none;
+}
+
+.qa:last-child {
+    margin-bottom: 0;
+}
+
+.qa strong:first-child {
+    font-family: var(--font-serif);
+    font-size: 1.15em;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.qa p {
+    margin-top: 0.45rem;
+}
+
+mjx-container[display="true"] {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.45rem 0;
+}
+
+.footer {
+    font-family: var(--font-sans);
+    color: var(--secondary);
+    font-size: 13px;
+    border: none;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media (max-width: 720px) {
+    .main {
+        padding-top: 22px;
+    }
+
+    .post-title {
+        font-size: 32px;
+    }
+
+    .first-entry.home-info .entry-header h1 {
+        font-size: 32px;
+    }
+
+    .post-content {
+        font-size: 17px;
+    }
+
+    html[lang="zh"] .post-content {
+        font-size: 16px;
+    }
+
+    .md-content h2 {
+        font-size: 25px;
+    }
+
+    .post-entry {
+        padding: 18px 14px;
+        margin: 0 -14px 10px;
+    }
+
+    .archive-entry {
+        padding: 12px 10px;
+        margin: 0 -10px 4px;
+    }
+}

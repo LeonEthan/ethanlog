@@ -1,0 +1,40 @@
+{{- $meta := slice }}
+{{- $isZh := eq .Lang "zh" }}
+
+{{- if not .Date.IsZero -}}
+    {{- if $isZh -}}
+        {{- $meta = $meta | append (printf "<span title='%s'>日期：%s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default "2006-01-02" site.Params.DateFormat))) }}
+    {{- else -}}
+        {{- $meta = $meta | append (printf "<span title='%s'>Date: %s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default "January 2, 2006" site.Params.DateFormat))) }}
+    {{- end -}}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+    {{- if $isZh -}}
+        {{- $meta = $meta | append (printf "<span>预计阅读：%d 分钟</span>" .ReadingTime) }}
+    {{- else -}}
+        {{- $meta = $meta | append (printf "<span>Estimated Reading Time: %d min</span>" .ReadingTime) }}
+    {{- end -}}
+{{- end }}
+
+{{- if (.Param "ShowWordCount") -}}
+    {{- if $isZh -}}
+        {{- $meta = $meta | append (printf "<span>约 %d 字</span>" .WordCount) }}
+    {{- else -}}
+        {{- $meta = $meta | append (printf "<span>%d words</span>" .WordCount) }}
+    {{- end -}}
+{{- end }}
+
+{{- if not (.Param "hideAuthor") -}}
+    {{- with (partial "author.html" .) }}
+        {{- if $isZh -}}
+            {{- $meta = $meta | append (printf "<span>作者：%s</span>" .) }}
+        {{- else -}}
+            {{- $meta = $meta | append (printf "<span>Author: %s</span>" .) }}
+        {{- end -}}
+    {{- end }}
+{{- end }}
+
+{{- with $meta }}
+    {{- delimit . "&nbsp;&nbsp;|&nbsp;&nbsp;" | safeHTML -}}
+{{- end -}}

@@ -1,0 +1,9 @@
+{
+  "name": "ethanslog",
+  "private": true,
+  "scripts": {
+    "dev": "hugo server -D",
+    "build": "hugo --gc --minify --cleanDestinationDir",
+    "deploy": "hugo --gc --minify --cleanDestinationDir && npx -y wrangler pages deploy public --project-name ethanslog --branch main --commit-dirty=true"
+  }
+}
